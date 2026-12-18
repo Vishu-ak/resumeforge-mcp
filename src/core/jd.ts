@@ -165,6 +165,13 @@ const CERT_PATTERNS = [
   /\b(?:Microsoft Certified|Azure) [A-Z][\w -]*?(?:Associate|Expert|Fundamentals)\b/g,
   /\bAZ-\d{3}\b/g,
   /\bGoogle (?:Cloud )?Professional [A-Z][\w ]+/g,
+  /\bDatabricks Certified [A-Z][\w -]+/g,
+  /\bSnowPro (?:Core|Advanced)(?: [A-Z][\w -]*)?/g,
+  /\bSalesforce Certified [A-Z][\w -]+/g,
+  /\bHashiCorp Certified: [A-Z][\w -]+/g,
+  /\bGoogle Associate Cloud Engineer\b/g,
+  /\bGIAC [A-Z][\w -]+/g,
+  
   /\b(CKA|CKAD|CKS|CISSP|CISM|CISA|OSCP|CEH|PMP|CAPM|CSM|PSM|CPA|CFA|CFP|SHRM-CP|SHRM-SCP|ITIL|Six Sigma(?: Green| Black)? ?Belt|Security\+|Network\+|A\+|CCNA|CCNP|RHCE|RHCSA|TOGAF)\b/g,
 ];
 

@@ -13,6 +13,13 @@ import { Resume } from "../src/schemas.js";
 
 const ex = (f: string) => readFileSync(fileURLToPath(new URL(`../examples/${f}`, import.meta.url)), "utf8");
 const JD = ex("sample-jd.txt");
+
+describe("certification patterns", () => {
+  it("extracts Databricks, SnowPro, Salesforce, HashiCorp, Google ACE and GIAC certifications", () => {
+    const jd = analyzeJobDescription("Data Engineer. Databricks Certified Data Engineer Associate, SnowPro Core, Salesforce Certified Administrator, HashiCorp Certified: Terraform Associate, Google Associate Cloud Engineer preferred. GIAC GSEC.");
+    expect(jd.certifications).toEqual(expect.arrayContaining(["Databricks Certified Data Engineer Associate", "SnowPro Core", "Salesforce Certified Administrator", "HashiCorp Certified: Terraform Associate", "Google Associate Cloud Engineer", "GIAC GSEC"]));
+  });
+});
 const RESUME = ex("sample-resume.txt");
 const LINKEDIN = ex("sample-linkedin.txt");
 const TAILORED = Resume.parse(JSON.parse(ex("sample-tailored-resume.json")));
